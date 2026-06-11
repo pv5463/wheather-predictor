@@ -1,0 +1,1 @@
+date,temp_avg,temp_max,temp_min,humidity,wind_speed,pressure,rainfall,visibility,conditions,city,is_outlier,year,month,day,day_of_week,quarter,week_number,day_of_year,season,season_num,rolling_mean_7d,rolling_std_7d,rolling_mean_14d,rolling_std_14d,rolling_mean_30d,rolling_std_30d,lag_1d,lag_7d,lag_30d,temp_diff_1d,temp_diff_7d,temp_pct_change

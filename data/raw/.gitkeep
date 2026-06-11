@@ -1,0 +1,9 @@
+# Place your raw weather CSV datasets here.
+# Recommended sources:
+#   - Kaggle: https://www.kaggle.com/datasets?search=weather
+#   - NOAA:   https://www.ncdc.noaa.gov/cdo-web/datasets
+#   - OpenWeatherMap historical data API
+#
+# Expected columns (at minimum):
+#   date, temp_max, temp_min, temp_avg, humidity,
+#   wind_speed, pressure, rainfall, visibility
